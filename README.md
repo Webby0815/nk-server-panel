@@ -1,4 +1,4 @@
-# fivem-panel: Server-Ressource für die App "NK Server-Panel"
+# fivem-panel: Server-Ressource für die App "RSMM - Roleplay Server Manager"
 
 Ohne diese Ressource auf deinem FiveM-Server kann sich die App nicht verbinden.
 
